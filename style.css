@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f7f1;
+    color: #24352a;
+    line-height: 1.6;
+}
+
+header {
+    background: #246b45;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c9f2d5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero {
+    padding: 55px 10px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 34px;
+    color: #246b45;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    margin-bottom: 22px;
+}
+
+.btn {
+    display: inline-block;
+    background: #287849;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+.btn:hover {
+    background: #185a34;
+}
+
+section {
+    margin-bottom: 28px;
+    scroll-margin-top: 20px;
+}
+
+h2 {
+    margin-bottom: 16px;
+    color: #246b45;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.stat {
+    background: white;
+    padding: 22px 10px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.stat h3 {
+    font-size: 30px;
+}
+
+.fresh h3 {
+    color: #21834c;
+}
+
+.warning h3 {
+    color: #d18a17;
+}
+
+.expired h3 {
+    color: #c93636;
+}
+
+.card {
+    background: white;
+    padding: 23px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd9ce;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #66a981;
+    border-color: #287849;
+}
+
+#foodList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.food-item {
+    background: #f7faf7;
+    border: 1px solid #dce9dd;
+    border-left: 5px solid #21834c;
+    padding: 15px;
+    border-radius: 9px;
+}
+
+.food-item.near {
+    border-left-color: #d18a17;
+}
+
+.food-item.expired {
+    border-left-color: #c93636;
+}
+
+.food-item h3 {
+    color: #246b45;
+}
+
+.food-item p {
+    margin: 5px 0;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.delete {
+    background: #c93636;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 7px 12px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#reminders, #useFirst {
+    padding-left: 22px;
+}
+
+#reminders li, #useFirst li {
+    padding: 6px;
+}
+
+#permissionStatus {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #287849;
+}
+
+footer {
+    background: #246b45;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 13px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshTrack - Smart Food Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🥬 FreshTrack</div>
+    <nav>
+        <a href="#dashboard">Home</a>
+        <a href="#add">Add Food</a>
+        <a href="#inventory">Inventory</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <h1>Food Waste Reduction & Expiry Management</h1>
+        <p>Manage your food, track expiry dates and reduce food wastage.</p>
+        <a href="#add" class="btn">Add Food Product</a>
+    </section>
+
+    <section id="dashboard">
+        <h2>Dashboard</h2>
+
+        <div class="stats">
+            <div class="stat">
+                <h3 id="total">0</h3>
+                <p>Total Items</p>
+            </div>
+            <div class="stat fresh">
+                <h3 id="fresh">0</h3>
+                <p>Fresh</p>
+            </div>
+            <div class="stat warning">
+                <h3 id="near">0</h3>
+                <p>Near Expiry</p>
+            </div>
+            <div class="stat expired">
+                <h3 id="expired">0</h3>
+                <p>Expired</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🔔 Expiry Reminders</h2>
+            <ul id="reminders"></ul>
+            <button class="btn" id="enableNotifications">
+                Enable Browser Notifications
+            </button>
+            <p id="permissionStatus"></p>
+        </div>
+
+        <div class="card">
+            <h2>📋 Use First Recommendations</h2>
+            <ul id="useFirst"></ul>
+        </div>
+    </section>
+
+    <section id="add" class="card">
+        <h2>➕ Add Food Product</h2>
+
+        <form id="foodForm">
+
+            <label>Product Name</label>
+            <input type="text" id="foodName"
+                   placeholder="Example: Milk" required>
+
+            <label>Category</label>
+            <select id="category">
+                <option>Dairy</option>
+                <option>Fruits</option>
+                <option>Vegetables</option>
+                <option>Bakery</option>
+                <option>Packaged</option>
+                <option>Beverages</option>
+                <option>Other</option>
+            </select>
+
+            <label>Quantity</label>
+            <input type="number" id="quantity"
+                   min="1" value="1" required>
+
+            <label>Expiry Date</label>
+            <input type="date" id="expiryDate" required>
+
+            <label>Reminder Before Expiry (Days)</label>
+            <input type="number" id="reminderDays"
+                   min="0" max="30" value="3" required>
+
+            <button type="submit" class="btn">Save Product</button>
+        </form>
+    </section>
+
+    <section id="inventory" class="card">
+        <h2>🗂️ Food Inventory</h2>
+        <input type="search" id="search"
+               placeholder="Search food products...">
+
+        <div id="foodList"></div>
+    </section>
+
+    <section id="about" class="card">
+        <h2>About FreshTrack</h2>
+        <p>
+            FreshTrack is a food waste reduction and expiry
+            management system that helps users maintain food
+            inventory, monitor expiry dates and receive reminders.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    Community Project | Department of Computer Science and Engineering
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
